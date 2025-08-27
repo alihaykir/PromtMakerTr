@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Prompt Maker",
+  "description": "An application to help users generate detailed and effective prompts for various AI models like Midjourney, DALL-E 3, and Stable Diffusion by providing a structured interface and leveraging a powerful language model.",
+  "requestFramePermissions": []
+}
